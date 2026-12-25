@@ -21,6 +21,8 @@ import {
   SiNestjs,
   SiPostgresql,
   SiClerk,
+  SiAnthropic,
+  SiOpenai,
 } from "react-icons/si";
 import { FaAws } from "react-icons/fa";
 import type { IconType } from "react-icons";
@@ -29,7 +31,7 @@ export const profile = {
   name: "Brijesh Bhatt",
   role: "Full Stack Developer",
   experience: "3 Years",
-  company: "MethodHub",
+  company: "MethodHub Software Ltd.",
   location: "Mohali, India",
   email: "brijeshbhatt5699@gmail.com",
   phone: "+91 9569599163",
@@ -39,7 +41,7 @@ export const profile = {
   tagline:
     "Building scalable full-stack applications with React, Node.js, TypeScript, MongoDB, MySQL and PostgreSQL..",
   summary:
-    "MERN Stack Developer with 3 years of experience, currently at MethodHub. I architect scalable web platforms end-to-end — from snappy React/Next.js front-ends to performant Node.js APIs and well-tuned MySQL/MongoDB/PostgreSQL schemas.",
+    "MERN Stack Developer with 3 years of experience, currently at MethodHub Software Ltd. I architect scalable web platforms end-to-end — from snappy React/Next.js front-ends to performant Node.js APIs and well-tuned MySQL/MongoDB/PostgreSQL schemas.",
   specialties: [
     "React.js",
     "Next.js",
@@ -100,11 +102,18 @@ export const skillGroups: SkillGroup[] = [
       { name: "Vercel", icon: SiVercel, level: 88, color: "#ffffff" },
     ],
   },
+  {
+    title: "AI Agents",
+    items: [
+      { name: "Claude", icon: SiAnthropic, level: 80, color: "#D97757" },
+      { name: "OpenAI Codex", icon: SiOpenai, level: 80, color: "#ffffff" },
+    ],
+  },
 ];
 
 export const experiences = [
   {
-    company: "MethodHub",
+    company: "MethodHub Software Ltd.",
     role: "Full Stack Developer",
     location: "Mohali, India",
     duration: "Oct 2023 — Present",
@@ -120,23 +129,46 @@ export const experiences = [
 
 export const projects = [
   {
-    name: "OnPoint Warranty",
-    tagline: "Enterprise warranty platform with 4 role-based portals.",
+    name: "Zynvero",
+    organization: "ERP for Schools and Colleges",
+    duration: "Mar 2026 — Present",
+    tagline: "Institution-level ERP for schools and colleges, on web and mobile.",
     description:
-      "Contributed to the OnPoint Warranty platform — building Consumer, Dealer, Admin, and Servicer portals on a microservices architecture. React + TypeScript on the front, Node.js + Express + MySQL on the back, with a strong focus on performance and clean role separation.",
-    tech: ["React.js", "TypeScript", "Node.js", "Express.js", "MySQL", "Microservices"],
-    live: "https://www.onpointwarranty.com/",
-    // github: "https://github.com/BhattBrijesh",
+      "Part of an institution-level ERP platform for schools and colleges, with web and mobile experiences. Built reusable React Native and Expo fee payment and wallet screens connected to REST APIs, with payment actions restricted by user role.",
+    tech: ["React Native", "TypeScript", "Expo", "NestJS", "PostgreSQL"],
+    live: "https://dev.zynvero.ai",
     accent: "from-sky-500/30 via-blue-500/20 to-indigo-500/30",
   },
   {
-    name: "OmAstro Solutions",
-    tagline: "Real-time astrologer consultation platform.",
+    name: "Refer a Friend",
+    organization: "Centra Credit Union (US)",
+    duration: "May 2026 — Oct 2026",
+    tagline: "Digital banking referral experience.",
     description:
-      "Built an astrologer marketplace where users discover, message, and consult astrologers in real time. Includes a Hindu calendar, rituals catalogue, and a content layer optimized with React Query caching. Backend powered by Express + MongoDB with structured procedures for fast lookups.",
-    tech: ["React.js", "React Query", "Node.js", "Express.js", "MongoDB"],
-    live: "https://www.omastrosolutions.com/",
-    github: "https://github.com/BhattBrijesh",
+      "Contributed to a digital banking referral interface built with JavaScript, HTML, and CSS. The referral flow supported single sign-on and QR code generation.",
+    tech: ["JavaScript", "HTML", "CSS", "REST APIs", "ASP.NET"],
+    accent: "from-emerald-500/30 via-teal-500/20 to-cyan-500/30",
+  },
+  {
+    name: "OnPoint – Service Avenger",
+    organization: "OnPoint Warranty Solutions (US Insurtech)",
+    duration: "Oct 2023 — Aug 2026",
+    tagline: "Enterprise warranty, insurance, and field service management.",
+    description:
+      "An enterprise service management platform that streamlines end-to-end warranty and service operations, including service order creation, automated servicer assignment, appointment scheduling, claims processing, authorization management, and payment workflows. Integrates with Phoenix, NetSuite, Kustomer, Magento, and OEM platforms to enable seamless data exchange, process automation, and efficient service delivery.",
+    tech: ["React.js", "TypeScript", "Node.js", "Express.js", "MySQL"],
+    live: "https://dispatch.serviceavenger.com",
+    accent: "from-amber-500/30 via-orange-500/20 to-rose-500/30",
+  },
+  {
+    name: "Om Astro",
+    organization: "Personal Project",
+    duration: "",
+    tagline: "Website for astrology services.",
+    description:
+      "Built a React.js website for astrology services using Vite and connected the interface to Express.js REST APIs backed by MongoDB.",
+    tech: ["React.js", "Vite", "Node.js", "Express.js", "MongoDB"],
+    live: "https://astroomsolution.vercel.app/",
     accent: "from-fuchsia-500/30 via-purple-500/20 to-indigo-500/30",
   },
 ];

@@ -46,7 +46,7 @@ export const Route = createFileRoute("/")({
           "@type": "Person",
           name: "Brijesh Bhatt",
           jobTitle: "Full Stack Developer",
-          worksFor: { "@type": "Organization", name: "MethodHub" },
+          worksFor: { "@type": "Organization", name: "MethodHub Software Ltd." },
           email: "mailto:brijeshbhatt5699@gmail.com",
           telephone: "+91 9569599163",
           address: { "@type": "PostalAddress", addressLocality: "Mohali", addressCountry: "IN" },

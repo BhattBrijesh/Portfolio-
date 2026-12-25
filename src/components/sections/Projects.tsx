@@ -67,6 +67,16 @@ export function Projects() {
                   <FiArrowUpRight className="h-6 w-6 shrink-0 text-muted-foreground transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-electric" />
                 </div>
 
+                <div className="mt-2 flex flex-wrap items-center gap-x-2 text-xs text-muted-foreground">
+                  <span>{p.organization}</span>
+                  {p.duration && (
+                    <>
+                      <span aria-hidden="true">·</span>
+                      <span>{p.duration}</span>
+                    </>
+                  )}
+                </div>
+
                 <p className="mt-3 text-sm text-muted-foreground">{p.description}</p>
 
                 <div className="mt-5 flex flex-wrap gap-2">
@@ -80,26 +90,30 @@ export function Projects() {
                   ))}
                 </div>
 
-                <div className="mt-6 flex gap-3">
-                  <a
-                    href={p.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-electric to-purple-accent px-4 py-2 text-xs font-medium text-white transition-transform hover:scale-105"
-                  >
-                    <FiExternalLink className="h-3.5 w-3.5" /> Live demo
-                  </a>
-                  {p.github && (
-                    <a
-                      href={p.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-foreground transition-colors hover:bg-white/10"
-                    >
-                      <FiGithub className="h-3.5 w-3.5" /> Source
-                    </a>
-                  )}
-                </div>
+                {(p.live || p.github) && (
+                  <div className="mt-6 flex gap-3">
+                    {p.live && (
+                      <a
+                        href={p.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-electric to-purple-accent px-4 py-2 text-xs font-medium text-white transition-transform hover:scale-105"
+                      >
+                        <FiExternalLink className="h-3.5 w-3.5" /> Live demo
+                      </a>
+                    )}
+                    {p.github && (
+                      <a
+                        href={p.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-4 py-2 text-xs text-foreground transition-colors hover:bg-white/10"
+                      >
+                        <FiGithub className="h-3.5 w-3.5" /> Source
+                      </a>
+                    )}
+                  </div>
+                )}
               </div>
             </motion.article>
           ))}
